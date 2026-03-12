@@ -1,5 +1,5 @@
 import SectionTitle from '@/modules/home/shared/components/SectionTitle';
-import CustomFeature from './components/customFeature';
+import CustomFeature from './components/CustomFeature';
 
 import features from './features';
 const OurFeatures = () => {
